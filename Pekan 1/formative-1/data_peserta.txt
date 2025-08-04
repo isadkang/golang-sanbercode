@@ -1,0 +1,11 @@
+Data Peserta Bootcamp Digital Skill - Golang Backend Development
+1. Nama: Muhammad Irsyad Nataprawira
+2. Email: irsyadnataprawira15@gmail.com
+3. Sistem Operasi yang digunakan: Windows
+4. Akun Github: isadkang
+5. Akun Telegram: Irsyad Nataprawira (@natanxs)
+6. Role Pekerjaan (BE/FE/DEVOPS/MAHASISWA) :  BE
+7. Umur: 19
+8. Pernah menggunakan Go? : Tidak
+9. Bahasa Pemrograman yg pernah dipelajari: Java, Javascript, PHP, Dart, Typescript, Python
+10. Pernah membuat REST API? : Pernah, menggunakan Nodejs (strapijs), Springboot dan Laravel
