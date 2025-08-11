@@ -3,19 +3,6 @@ package main
 import "fmt"
 
 func main() {
-	// Soal 5 dihari kemarin
-	title("Soal 5 kemarin")
-	for i := 1; i <= 20; i++ {
-		if i%2 != 0 && i%3 == 0 {
-			fmt.Println(i, "- I Love Coding")
-		} else if i%2 == 0 {
-			fmt.Println(i, "- Berkualitas")
-		} else {
-			fmt.Println(i, "- Santai")
-		}
-	}
-
-	divider()
 	title("Soal 1")
 	for i := 1; i <= 7; i++ {
 		for j := 1; j <= i; j++ {
